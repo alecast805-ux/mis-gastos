@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Mis gastos",
+    "slug": "mis-gastos",
+    "version": "1.0.0",
+    "platforms": ["ios", "web"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1a0f1f",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.misgastosdiario.app",
+      "supportsTablet": false,
+      "config": { "usesNonExemptEncryption": false },
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "es",
+        "CFBundleLocalizations": ["es"],
+        "RCTAsyncStorageExcludeFromBackup": false
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [
+      "expo-font",
+      "expo-system-ui",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 180, "backgroundColor": "#1a0f1f" }],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
